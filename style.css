@@ -1,0 +1,142 @@
+/* --- NEW BODY STYLES WITH BACKGROUND IMAGE --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+    /* Image from Pexels */
+    background-image: url('https://images.pexels.com/photos/262047/pexels-photo-262047.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Keeps the background stationary on scroll */
+}
+
+/* Header and Navigation Bar */
+header {
+    background-color: rgba(44, 62, 80, 0.9); /* Slightly transparent header */
+    color: #ecf0f1;
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    /* Added backdrop-filter for a subtle blur effect on the header too */
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.header-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 { 
+    margin: 0; 
+    font-size: 1.8rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.4); /* Makes text pop against background */
+}
+nav ul { margin: 0; padding: 0; list-style: none; }
+nav ul li { display: inline; margin-left: 20px; }
+nav a { color: #ecf0f1; text-decoration: none; font-size: 1rem; transition: color 0.3s ease; }
+nav a:hover { color: #3498db; }
+
+/* Main Content Area */
+main { 
+    padding: 2rem 0; 
+}
+
+/* --- UPDATED CONTAINER WITH "FROSTED GLASS" EFFECT --- */
+.container {
+    background-color: rgba(255, 255, 255, 0.9); /* White with 90% opacity */
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto; /* Added top/bottom margin */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    /* This creates the blur effect */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+h2 { color: #2c3e50; border-bottom: 2px solid rgba(44, 62, 80, 0.1); padding-bottom: 0.5rem; margin-top: 0; }
+
+/* Status Message Styling */
+#statusMessage {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    display: none;
+}
+#statusMessage.status-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    display: block;
+}
+#statusMessage.status-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    display: block;
+}
+
+/* Form Styles */
+.form-group { margin-bottom: 1rem; }
+.form-group label { display: block; margin-bottom: 0.5rem; font-weight: bold; }
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+    background-color: rgba(255, 255, 255, 0.5); /* Make inputs slightly transparent too */
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+textarea { resize: vertical; }
+
+button[type="submit"] {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button[type="submit"]:hover { background-color: #2980b9; }
+
+/* Table Styles */
+.table-container { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { padding: 12px 15px; border: 1px solid #ddd; text-align: left; }
+thead { background-color: #34495e; color: #fff; }
+tbody tr { background-color: rgba(242, 242, 242, 0.8); }
+tbody tr:nth-child(even) { background-color: rgba(228, 228, 228, 0.8); }
+tbody tr:hover { background-color: rgba(224, 224, 224, 1); }
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.delete-btn:hover { background-color: #c0392b; }
+
+/* Footer */
+footer { 
+    text-align: center; 
+    padding: 1.5rem 0; 
+    background-color: rgba(44, 62, 80, 0.9); /* Slightly transparent footer */
+    color: #ecf0f1;
+    margin-top: 2rem;
+}
